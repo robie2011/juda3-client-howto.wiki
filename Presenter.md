@@ -20,8 +20,7 @@ Move the window to you presentation display and click on the button on bottom-ri
 _Image: Presentation Window. Button on bottom-right switchs to fullscreen mode._
 
 ## Display songsheet
-To display songsheet open your desired song by using song browser on the left sidebar.
- And click on the song part you like to show on presenter. Active song part is highlighted with background color.
+To display songsheet open your desired song by using song browser on the left sidebar and click on the song part you like to show on presenter. Active song part is highlighted with background color.
 
  ![active part](presenter_active_part.png)
 
