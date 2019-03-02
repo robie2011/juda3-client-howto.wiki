@@ -33,7 +33,7 @@ To display songsheet open your desired song by using song browser on the left si
  _Image: Presenter Quickaccess Buttons_
 
  ## Set presenter blank
- To set presenter blank click on the quickaccess button first on the left.
+ To set presenter blank click on the first button on the left.
 
  ![set blank](presenter_blank.png)
 
