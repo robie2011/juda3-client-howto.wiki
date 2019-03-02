@@ -1,5 +1,3 @@
-# Presenter
-
 ## What is a presenter?
 Judasheet.com offers simple song presenter built on web technology. That means, all you need for using presenter is just a modern webbrowser. 
 
