@@ -1,4 +1,3 @@
-# Working with Texteditor
 ## Opening Texteditor
 To open the texteditor for creating new sheet click on the `+` (plus) button on the left side of the sidebar. It is also possible to open the text editor by click on the `Create Songsheet` button on the landing page.
 
