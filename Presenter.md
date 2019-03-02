@@ -40,4 +40,4 @@ To display songsheet open your desired song by using song browser on the left si
 _Image: Set presenter blank_
 
 ## Create song collection for presentation
-The best way (currently) to create a collection of songs for a worship session is to mark desired songs as favorite. Read more about [Favorites](Favorites.md).
+The best way (currently) to create a collection of songs for a worship session is to mark desired songs as favorite. Read more about [Favorites](Favorites).
