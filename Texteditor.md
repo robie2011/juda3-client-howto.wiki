@@ -77,7 +77,7 @@ _Would result in (notice the second part is named `Chorus`):_
 
 ![sheet1](sheet1.png)
 
-Note: The third textgroup is labeld as `Vers 3`. This is an known software bug and will be fixed in the near future.
+Note: The third textgroup is labeled as `Vers 3`. This is an known software bug and will be fixed in the near future.
 
 ## IMPORTANT NOTES
   1. __DO NOT WRITE SAME SONG PART MULTIPLE TIMES.__ It is up to worship leader in which order and how many times he want to repeat which song parts. It should also be easy to locate the next part for presenter.
