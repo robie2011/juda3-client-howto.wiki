@@ -17,6 +17,8 @@ Texteditor has 3 important fields which you have to fill up
 
 _Image: Song Editor View_
 
+To save the sheet click `Save` button on the bottom.
+
 ## Entering Song Text
 Songsheets in Judasheet.com are build on simple text structure. 
 You basically type lyrics as you would type in a simple text file.
@@ -82,6 +84,7 @@ _Would result in (notice the second part is named `Chorus`):_
   2. __KEEP LINE LENGTH SHORT.__ Text can be shown on a presenter with big font size. If your line length is too long than the presentation view can get messy.
   3. __LIMMIT AMOUNT OF LINES IN A SONG PART.__ Text can be shown on a presenter with big font size. If your song parts contains to many lines than the presentation view can get messy.
   4. __MEANINGFUL LINE BREAKS.__ Try to make a line break where this is meaningful when people sing this songs.
+  5. __SHORT TITLE.__ Use the song original title or some short title. Using long title name is not optimal for sidebar view.
 
 ## Where can I play around?
 If you want to play around resp. test the system than use the following site: http://test.judasheet.com
