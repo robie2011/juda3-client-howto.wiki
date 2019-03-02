@@ -1,5 +1,23 @@
 # Working with Texteditor
-## Introduction
+## Opening Texteditor
+To open the texteditor for creating new sheet click on the `+` (plus) button on the left side of the sidebar. It is also possible to open the text editor by click on the `Create Songsheet` button on the landing page.
+
+
+![Shows click buttons to open text editor](start.png)
+_Image: Start buttons to open text editor_
+
+## Texteditor
+Texteditor has 3 important fields which you have to fill up
+ 
+  1. Title: Enter the song title
+  2. Main Language: Enter the original language of the song
+  3. Lyrics: Here you can enter the song text (see examples in section _"Entering Song Text"_)
+
+![editor](editor.png)
+
+_Image: Song Editor View_
+
+## Entering Song Text
 Songsheets in Judasheet.com are build on simple text structure. 
 You basically type lyrics as you would type in a simple text file.
 
@@ -27,14 +45,14 @@ _Would result in:_
 
 ![sheet0](sheet0.png)
 
-## Song Parts
+## Marking Song Parts
 As you have seen in the example above, text groups are automatically labeled as Vers 1, Vers 2, Vers 3 etc.
 
 However, It is possible to label textgroups with other names. Supported label names (currently) are "Chorus", "Bridge" and "Intro".
 
-To use the labels just write the names with a hashtag (`#Chorus`, `#Bridge`, `#Intro`) before the textgroup. 
+To use the label just write the name with a hashtag (`#Chorus`, `#Bridge`, `#Intro`) before the textgroup. 
 
-_Here is an example input in texteditor:_
+_Here is an example input in texteditor (notice the second textgroup):_
 ```
 Who am I that You are mindful of me
 That You hear me
