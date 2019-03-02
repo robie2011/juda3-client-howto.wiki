@@ -1,5 +1,3 @@
-# Favorites
-
 Songs can be marked as favorite (Star-Button) to easily find them later in song browser. Favorite songs are show on the top of the song list.
 
 ![mark](favorite_marking.png)
